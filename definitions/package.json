@@ -1,0 +1,9 @@
+{
+  "name": "@dataxapi/definitions",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./urls": "./urls.ts"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "dataxapi-ads-source",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/extension-ads",
+    "apps/extension",
+    "definitions"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace @dataxapi/extension-ads"
+  },
+  "engines": {
+    "node": "24.x",
+    "npm": ">=11"
+  }
+}
